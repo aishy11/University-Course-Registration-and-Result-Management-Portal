@@ -18,3 +18,6 @@ Plain PHP (PDO) + MySQL.
 
 ## Folders
 admin/ config/ css/ database/ includes/ js/ + root pages (index, login, register, courses, my-courses, results, profile, logout)
+
+## How to Run The Project
+Click on start.bat file and in terminal type ".\start.bat" and press enter to run the website of the university portal.
